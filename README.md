@@ -6,6 +6,8 @@
 
 > macOS is the target. So far it has been tested on Linux only.
 
+**[Live demo](https://systemc.vercel.app)**
+
 ## Features
 
 - Interactive map with a keyboard-friendly list
